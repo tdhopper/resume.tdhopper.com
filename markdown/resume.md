@@ -38,6 +38,10 @@ Build training and evaluation infrastructure for Spotify’s Artist-First AI Mus
 * Researched machine learning methods for dynamic malware detection and guided the team in Python development and testing
 
 
+```{=context}
+\testpage[8]
+```
+
 #### Distil Networks <br>Data Scientist, *October 2015 – November 2017*
 
 * Led development of a real-time malicious bot detection platform on Apache Storm
@@ -67,9 +71,7 @@ Technical Tools
     * **Backend and developer tooling:** PostgreSQL, MySQL, Flask, Buildkite, CI/CD
 
 Open source contributions
-:   Contributor to a variety of Python libraries, including
-
-    [CPython](https://github.com/python/cpython/commits?author=tdhopper) · [datamicroscopes](https://datamicroscopes.github.io/) · [streamparse](https://github.com/pystorm/streamparse/commits?author=tdhopper) · [conda](https://github.com/conda/conda/commits?author=tdhopper) · [lda](https://github.com/ariddell/lda/commits?author=tdhopper) · [pandas](https://github.com/pandas-dev/pandas/commits?author=tdhopper)
+:   [CPython](https://github.com/python/cpython/commits?author=tdhopper) · [datamicroscopes](https://datamicroscopes.github.io/) · [streamparse](https://github.com/pystorm/streamparse/commits?author=tdhopper) · [conda](https://github.com/conda/conda/commits?author=tdhopper) · [lda](https://github.com/ariddell/lda/commits?author=tdhopper) · [pandas](https://github.com/pandas-dev/pandas/commits?author=tdhopper)
 
 Education
 ---------
@@ -90,7 +92,6 @@ Personal Projects
 
 * [pydevtools.com](https://pydevtools.com): Python Developer Tooling Handbook
 * [pythonplot.com](https://pythonplot.com): A Rosetta Stone of Python plotting libraries for exploratory data analysis
-* [Notes on Dirichlet Processes](https://dp.tdhopper.com): Notes on nonparametric Bayesian methods
 
 ----
 
