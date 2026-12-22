@@ -16,10 +16,10 @@ Training and evaluation infrastructure for Spotify's Artist-First AI Music Lab.
 
 * Designed and launched a self-service web platform and CLI for evaluating generated audio, combining automated quality metrics, human listening tests, and model comparisons
 * Built pipelines to collect human preference data for model training and automate statistical analysis of listening tests
-* Architected distributed PyTorch training job submission and queueing on Kubernetes (Kueue, Ray), unifying packaging, retry handling, and multi-cluster GPU scheduling
+* Architected distributed PyTorch training job submission and queueing on Kubernetes (Kueue, Ray)
 * Expanded experiment tracking and GPU observability with historical GPU-hours reporting and interactive Slack controls for long-running jobs
-* Standardized Python tooling and AI-assisted development across three repositories, including agent-friendly CLIs, shared guidance, and automated code review
-* Led the company-wide Python Guild and helped onboard and assess research engineers
+* Standardized Python tooling and AI-assisted development across research repositories, including agent-friendly CLIs and automated code review
+* Facilitated the company-wide Python Guild and helped onboard research engineers
 
 #### [Varo Bank](https://www.varomoney.com/)<br>Sr. Staff Software Engineer, Machine Learning, *March 2024 – October 2024*<br>Staff Software Engineer, Machine Learning, *December 2021 – March 2024*
 
