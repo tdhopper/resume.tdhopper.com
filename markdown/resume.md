@@ -3,7 +3,7 @@ Tim Hopper
 
 ----
 
-> 💻 I'm an experienced machine learning engineer and Python developer specializing in machine learning platforms, feature stores, and developer tooling. I aim to build tools that enable fast iteration on machine learning products that will drive business value and make customers happy.
+> I'm a machine learning infrastructure engineer and Python developer. I build platforms and tools that help researchers develop, evaluate, and deploy machine learning models.
 
 ----
 
@@ -12,70 +12,64 @@ Experience
 
 #### [Spotify](https://www.spotify.com)<br>Machine Learning Infrastructure Engineer, *October 2024 – present*
 
-* Build training and evaluation infrastructure for Spotify’s Artist-First AI Music Lab, enabling researchers to iterate faster on audio machine learning models
-* Drive adoption of AI-assisted development practices across the team, establishing coding standards that improved AI-generated code quality
+Build training and evaluation infrastructure for Spotify’s Artist-First AI Music Lab.
 
-#### [Varo Bank](https://www.varomoney.com/)<br>Sr. Staff Software Engineer, Machine Learning, *March 2024 - October 2024*<br>Staff Software Engineer, Machine Learning, *December 2021 - March 2024*
+* Designed and launched a self-service platform for evaluating generated audio, combining automated metrics, listening tests, and model comparisons
+* Built pipelines for collecting human preference data and analyzing model comparisons; improved the reliability of the underlying statistical methods
+* Architected distributed PyTorch training job submission and queueing on Kubernetes (Kueue, Ray), unifying packaging, retry handling, and multi-cluster GPU scheduling
+* Built and maintained tooling for experiment tracking, GPU utilization, and troubleshooting long-running jobs
+* Standardized Python tooling and AI-assisted development practices across three repositories, including shared coding guidance, documentation, and automated review
+* Led the company-wide Python Guild and helped onboard and assess research engineers
 
-* Developed machine learning platform for fraud detection, risk mitigation, lending, and marketing
-* Lead development of batch feature store using Tecton, enabling democratized feature creation and discovery
-* Guided team in implementing engineering best practices
+#### [Varo Bank](https://www.varomoney.com/)<br>Sr. Staff Software Engineer, Machine Learning, *March 2024 – October 2024*<br>Staff Software Engineer, Machine Learning, *December 2021 – March 2024*
 
-#### [DTN](https://dtn.com) <br>Data Science Architect, *August 2020 – December 2021*
+* Developed the machine learning platform for fraud detection, risk mitigation, lending, and marketing
+* Led development of a batch feature store using Tecton, enabling teams to create, discover, and reuse features
+* Set platform-wide engineering standards, led cross-team architecture reviews, and mentored engineers
 
-* Built and maintained data science infrastructure with AWS and CloudFormation
-* Enabled machine learning product development by building tools and platforms for data scientists
-* Trained and mentored data scientists in Python tooling and software engineering practice
-* Strategized and led the development of AWS infrastructure for big data usability and accessibility 
+#### [DTN](https://dtn.com)<br>Data Science Architect, *August 2020 – December 2021*
 
-#### [Blackberry | Cylance](https://www.blackberry.com/us/en/products/blackberry-cybersecurity) <br>Senior Data Scientist, *Nov 2017 – May 2020*
+* Built AWS infrastructure and Python tooling to make large research datasets accessible and usable by data scientists
+* Trained and mentored data scientists in Python tooling and software engineering practices
 
-* Led development of feature store using serverless AWS infrastructure
-* Developed and maintained Python packages for data ingestion, cleaning, and standardization
-* Guided data science team in best practices for Python development and software testing
-* Researched machine learning techniques for dynamic detection of malware
+#### [BlackBerry | Cylance](https://www.blackberry.com/us/en/products/blackberry-cybersecurity)<br>Senior Data Scientist, *November 2017 – May 2020*
+
+* Led development of a feature store on serverless AWS infrastructure and maintained Python data-processing libraries
+* Researched machine learning methods for dynamic malware detection and guided the team in Python development and testing
 
 
-#### [Distil Networks](http://www.distilnetworks.com/) <br>Data Scientist, *Oct 2015 – Nov 2017*
+#### Distil Networks <br>Data Scientist, *October 2015 – November 2017*
 
-* Led research for validation of JavaScript-based client fingerprinting technique
-* Constructed hierarchical Bayesian models for analysis of internet user behavior
-* Lead development of real-time identification platform for malicious web bots on Apache Storm
-* Introduced team to best practices in Python development and data analysis
+* Led development of a real-time malicious bot detection platform on Apache Storm
+* Built hierarchical Bayesian models of internet user behavior and validated JavaScript-based client fingerprinting
 
-#### [Qadium](https://qadium.com/) <br>Data Scientist, *Feb 2015 – Oct 2015*
+#### Qadium <br>Data Scientist, *February 2015 – October 2015*
 
-* Built [open-source tools](https://github.com/datamicroscopes/lda) in C++ and Python for topic modeling and inference on nonparametric Bayesian models
-* Wrote [instructional material](https://github.com/tdhopper/notes-on-dirichlet-processes/blob/master/README.md) for inference on nonparametric Bayesian models in with IPython notebooks
-* Maintained continuous integration with Travis-CI and automated deployment to Anaconda.org
+* Built [open-source C++ and Python tools](https://github.com/datamicroscopes/lda) for topic modeling and nonparametric Bayesian inference
+* Wrote [instructional material](https://github.com/tdhopper/notes-on-dirichlet-processes/blob/master/README.md) on Bayesian inference and automated releases to Anaconda.org
 
-#### [Parse.ly](https://www.parsely.com/) <br>Software Engineer, *Jan 2014 – Feb 2015*
+#### [Parse.ly](https://www.parsely.com/)<br>Software Engineer, *January 2014 – February 2015*
 
-* Developed algorithms in Python for aggregation of large-scale, streaming, time-series data
-* Built and maintained lambda architecture on AWS using Storm, Elasticsearch, Redis, and Cassandra
-* Contributed to [streamparse](https://github.com/parsely/streamparse), an open-source library for real-time stream processing in Python
+* Developed Python algorithms for real-time aggregation of large-scale time-series data on AWS
+* Contributed to [streamparse](https://github.com/pystorm/streamparse), an open-source library for real-time stream processing in Python
 
-#### [RTI International](http://www.rti.org/) <br>Data Scientist, *Oct 2012 – Jan 2014*
+#### [RTI International](http://www.rti.org/)<br>Data Scientist, *October 2012 – January 2014*
 
-* Provided analytics and computational support for one of the nation's leading nonprofit research institutions
-* Contributed to projects on social media analysis for public health, environmental GIS modeling, nonlinear mixed effect modeling, and text-mining-based crime forecasting
+* Provided analytics and computational support for research in public health, environmental modeling, and text mining
 
 Technical Experience
 --------------------
 
 Technical Tools
-:   I have an experience with a breadth of tools for machine learning, software development, and backend engineering.
-
-    * **Programming Languages (high proficiency):** Python
-    * **Programming Languages (some proficiency):** C++, Go, C#, Mathematica, R, SQL, Java, Javascript
-    * **Machine Learning Tools:** Scikit-Learn, PyTorch, MLFlow
-    * **Cloud Services:** Amazon Web Services (Batch, Lambda, ECS, S3, SQS, Glue)
-    * **Infrastructure and Configuration Tools**: Terraform, Cloud Formation, Ansible, Saltstack
+:   * **Languages:** Python, SQL; experience with C++, Go, R, and JavaScript
+    * **Machine learning:** PyTorch, Ray, scikit-learn, TensorBoard, MLflow
+    * **Infrastructure:** Kubernetes, Kueue, Docker, Terraform, AWS, Google Cloud (GKE, Cloud SQL, BigQuery, GCS, Dataflow)
+    * **Backend and developer tooling:** PostgreSQL, MySQL, Flask, Buildkite, CI/CD
 
 Open source contributions
 :   Contributor to a variety of Python libraries, including
 
-    [cpython](https://github.com/python/cpython/commits?author=tdhopper) · [datamicroscopes](https://datamicroscopes.github.io/) · [Streamparse](https://github.com/parsely/streamparse/commits?author=tdhopper) · [Conda](https://github.com/conda/conda/commits?author=tdhopper) · [lda](https://github.com/ariddell/lda/commits?author=tdhopper) · [Pandas](https://github.com/pandas-dev/pandas/commits?author=tdhopper)
+    [CPython](https://github.com/python/cpython/commits?author=tdhopper) · [datamicroscopes](https://datamicroscopes.github.io/) · [streamparse](https://github.com/pystorm/streamparse/commits?author=tdhopper) · [conda](https://github.com/conda/conda/commits?author=tdhopper) · [lda](https://github.com/ariddell/lda/commits?author=tdhopper) · [pandas](https://github.com/pandas-dev/pandas/commits?author=tdhopper)
 
 Education
 ---------
@@ -83,23 +77,20 @@ Education
 2010-2012
 :   **Master of Operations Research**; North Carolina State University, Raleigh, NC
 
-    *Research area: Reinforcement learning methods for healthcare operations*
-
-    *Instructor: Calculus 2*
+    *Research: reinforcement learning for healthcare operations*
 
 2004-2008
 :   **BS, Mathematics**; Grove City College, Grove City, PA
 
-    *Minor in Applied Physics; Minor in Computer Science; Summa Cum Laude*
+    *Summa Cum Laude; minors in Applied Physics and Computer Science*
 
 
 Personal Projects
 -----------------
 
-* [pydevtools.com](https://pydevtools.com): Ebook on Python developer tooling
+* [pydevtools.com](https://pydevtools.com): Python Developer Tooling Handbook
 * [pythonplot.com](https://pythonplot.com): A Rosetta Stone of Python plotting libraries for exploratory data analysis
-* [Notes on Dirichlet Processes](https://dp.tdhopper.com): Notes on Dirichlet processes for nonparametric Bayesian methods
-* [Into the Hopper](https://tdhopper.com/podcast): Podcast about machine learning and software engineering
+* [Notes on Dirichlet Processes](https://dp.tdhopper.com): Notes on nonparametric Bayesian methods
 
 ----
 
