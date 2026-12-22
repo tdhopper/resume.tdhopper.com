@@ -39,10 +39,33 @@ jobs:
           name: resume
           path: public/
           if-no-files-found: error
-      - name: Deploy merged master to Cloudflare Pages
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
-        uses: cloudflare/wrangler-action@v4
+  publish:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
         with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy public --project-name=resume-tdhopper --branch=main --commit-hash=${{ github.sha }} --commit-dirty=false
+          ref: pages
+      - uses: actions/download-artifact@v8
+        with:
+          name: resume
+          path: ${{ runner.temp }}/resume
+      - name: Commit the four public files for native Cloudflare Pages deployment
+        run: |
+          set -euo pipefail
+          for file in index.html tim-hopper-resume.pdf resume.docx resume.rtf; do
+            test -s "$RUNNER_TEMP/resume/$file"
+            cp "$RUNNER_TEMP/resume/$file" "$file"
+          done
+          git add index.html tim-hopper-resume.pdf resume.docx resume.rtf
+          if git diff --cached --quiet; then
+            echo "Generated pages are unchanged."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Publish résumé from $GITHUB_SHA"
+          git push origin HEAD:pages
