@@ -15,7 +15,7 @@ Experience
 Training and evaluation infrastructure for Spotify's Artist-First AI Music Lab.
 
 * Designed and launched a self-service web platform and CLI for evaluating generated audio, combining automated quality metrics, human listening tests, and model comparisons
-* Developed automated pipelines for collecting human preference data for DPO and listening-test analysis, correcting paired-comparison significance tests and caching LLM-generated result summaries
+* Built pipelines for collecting human preference data for model training and automating statistical analysis of listening tests
 * Architected distributed PyTorch training job submission and queueing on Kubernetes (Kueue, Ray), unifying packaging, retry handling, and multi-cluster GPU scheduling
 * Expanded the team's experiment tracking and GPU observability platform with historical GPU-hours analytics, Slack controls for long-running jobs, and fixes for out-of-memory failures in streaming telemetry
 * Standardized Python tooling and AI-assisted development practices across three repositories, including agent-friendly CLIs, shared coding guidance, documentation, and calibrated automated code review
