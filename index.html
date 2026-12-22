@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Tim Hopper: machine learning engineer</title>
+  <!--[if lt IE 9]>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv-printshiv.min.js"></script>
+  <![endif]-->
+  <style type="text/css">
+  /*
+   * Copyright 2013 Christophe-Marie Duquesne <chmd@chmd.fr>
+   *
+   * CSS for making a resume with pandoc. Inspired by moderncv.
+   *
+   * This CSS document is delivered to you under the CC BY-SA 3.0 License.
+   * https://creativecommons.org/licenses/by-sa/3.0/deed.en_US
+   */
+
+  /* Whole document */
+  body {
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      max-width: 800px;
+      margin: auto;
+      background: #FFFFFF;
+      padding: 10px 10px 10px 10px;
+  }
+
+  /* Title of the resume */
+  h1 {
+      font-size: 55px;
+      color: #5c5c5c;
+      text-align:center;
+      margin-bottom:15px;
+  }
+  /* h1:hover { */
+  /*     background-color: #757575; */
+  /*     color: #FFFFFF; */
+  /*     text-shadow: 1px 1px 1px #333; */
+  /* } */
+
+  /* Titles of categories */
+  h2 {
+      /* This is called "sectioncolor" in the ConTeXt stylesheet. */
+      color: #2C3E49;
+  }
+  /* There is a bar just before each category */
+  h2:before {
+      content: "";
+      display: inline-block;
+      margin-right:1%;
+      width: 16%;
+      height: 10px;
+      /* This is called "rulecolor" in the ConTeXt stylesheet. */
+      background-color: #709CB7;
+  }
+  /* h2:hover { */
+  /*     background-color: #397249; */
+  /*     color: #FFFFFF; */
+  /*     text-shadow: 1px 1px 1px #333; */
+  /* } */
+
+  /* Definitions */
+  dt {
+      float: left;
+      clear: left;
+      width: 17%;
+      font-weight: bold;
+  }
+  dd {
+      margin-left: 17%;
+      margin-bottom:7px;
+  }
+  p {
+      margin-top:0;
+      margin-bottom:7px;
+  }
+
+
+  /* Links */
+  a {
+      text-decoration: none;
+      color: #191970;
+  }
+  a:hover, a:active {
+      background-color: #701919;
+      color: #FFFFFF;
+      text-decoration: none;
+      text-shadow: 1px 1px 1px #333;
+  }
+
+  /* Horizontal separators */
+  hr {
+      color: #A6A6A6;
+  }
+
+  table {
+      width: 100%;
+  }
+  </style>
+</head>
+<body>
+<center><small>
+    <a href="https://tdhopper.com">tdhopper.com</a> ·
+    <a href="https://tdhopper.com/tdhopper">@tdhopper</a> ·
+    <a href="https://www.linkedin.com/in/tdhopper/">LinkedIn</a> ·
+    <a href="https://www.github.com/tdhopper/">Github</a>
+</small></center>
+
+<center><a href="/tim-hopper-resume.pdf">printable version</a></center>
+<h1 id="tim-hopper">Tim Hopper</h1>
+<hr />
+<blockquote>
+<p>I’m a machine learning infrastructure engineer and Python developer.
+I build platforms and tools that help researchers develop, evaluate, and
+deploy machine learning models.</p>
+</blockquote>
+<hr />
+<h2 id="experience">Experience</h2>
+<h4
+id="spotify-machine-learning-infrastructure-engineer-october-2024-present"><a
+href="https://www.spotify.com" target="_blank">Spotify</a><br>Machine
+Learning Infrastructure Engineer, <em>October 2024 – present</em></h4>
+<p>Build training and evaluation infrastructure for Spotify’s
+Artist-First AI Music Lab.</p>
+<ul>
+<li>Designed and launched a self-service platform for evaluating
+generated audio, combining automated metrics, listening tests, and model
+comparisons</li>
+<li>Built pipelines for collecting human preference data and analyzing
+model comparisons; improved the reliability of the underlying
+statistical methods</li>
+<li>Architected distributed PyTorch training job submission and queueing
+on Kubernetes (Kueue, Ray), unifying packaging, retry handling, and
+multi-cluster GPU scheduling</li>
+<li>Built and maintained tooling for experiment tracking, GPU
+utilization, and troubleshooting long-running jobs</li>
+<li>Standardized Python tooling and AI-assisted development practices
+across three repositories, including shared coding guidance,
+documentation, and automated review</li>
+<li>Led the company-wide Python Guild and helped onboard and assess
+research engineers</li>
+</ul>
+<h4
+id="varo-bank-sr.-staff-software-engineer-machine-learning-march-2024-october-2024-staff-software-engineer-machine-learning-december-2021-march-2024"><a
+href="https://www.varomoney.com/" target="_blank">Varo
+Bank</a><br>Sr. Staff Software Engineer, Machine Learning, <em>March
+2024 – October 2024</em><br>Staff Software Engineer, Machine Learning,
+<em>December 2021 – March 2024</em></h4>
+<ul>
+<li>Developed the machine learning platform for fraud detection, risk
+mitigation, lending, and marketing</li>
+<li>Led development of a batch feature store using Tecton, enabling
+teams to create, discover, and reuse features</li>
+<li>Set platform-wide engineering standards, led cross-team architecture
+reviews, and mentored engineers</li>
+</ul>
+<h4 id="dtn-data-science-architect-august-2020-december-2021"><a
+href="https://dtn.com" target="_blank">DTN</a><br>Data Science
+Architect, <em>August 2020 – December 2021</em></h4>
+<ul>
+<li>Built AWS infrastructure and Python tooling to make large research
+datasets accessible and usable by data scientists</li>
+<li>Trained and mentored data scientists in Python tooling and software
+engineering practices</li>
+</ul>
+<h4
+id="blackberry-cylance-senior-data-scientist-november-2017-may-2020"><a
+href="https://www.blackberry.com/us/en/products/blackberry-cybersecurity"
+target="_blank">BlackBerry | Cylance</a><br>Senior Data Scientist,
+<em>November 2017 – May 2020</em></h4>
+<ul>
+<li>Led development of a feature store on serverless AWS infrastructure
+and maintained Python data-processing libraries</li>
+<li>Researched machine learning methods for dynamic malware detection
+and guided the team in Python development and testing</li>
+</ul>
+<h4
+id="distil-networks-data-scientist-october-2015-november-2017">Distil
+Networks <br>Data Scientist, <em>October 2015 – November 2017</em></h4>
+<ul>
+<li>Led development of a real-time malicious bot detection platform on
+Apache Storm</li>
+<li>Built hierarchical Bayesian models of internet user behavior and
+validated JavaScript-based client fingerprinting</li>
+</ul>
+<h4 id="qadium-data-scientist-february-2015-october-2015">Qadium
+<br>Data Scientist, <em>February 2015 – October 2015</em></h4>
+<ul>
+<li>Built <a href="https://github.com/datamicroscopes/lda"
+target="_blank">open-source C++ and Python tools</a> for topic modeling
+and nonparametric Bayesian inference</li>
+<li>Wrote <a
+href="https://github.com/tdhopper/notes-on-dirichlet-processes/blob/master/README.md"
+target="_blank">instructional material</a> on Bayesian inference and
+automated releases to Anaconda.org</li>
+</ul>
+<h4 id="parse.ly-software-engineer-january-2014-february-2015"><a
+href="https://www.parsely.com/" target="_blank">Parse.ly</a><br>Software
+Engineer, <em>January 2014 – February 2015</em></h4>
+<ul>
+<li>Developed Python algorithms for real-time aggregation of large-scale
+time-series data on AWS</li>
+<li>Contributed to <a href="https://github.com/pystorm/streamparse"
+target="_blank">streamparse</a>, an open-source library for real-time
+stream processing in Python</li>
+</ul>
+<h4 id="rti-international-data-scientist-october-2012-january-2014"><a
+href="http://www.rti.org/" target="_blank">RTI International</a><br>Data
+Scientist, <em>October 2012 – January 2014</em></h4>
+<ul>
+<li>Provided analytics and computational support for research in public
+health, environmental modeling, and text mining</li>
+</ul>
+<h2 id="technical-experience">Technical Experience</h2>
+<dl>
+<dt>Technical Tools</dt>
+<dd>
+<ul>
+<li><strong>Languages:</strong> Python, SQL; experience with C++, Go, R,
+and JavaScript</li>
+<li><strong>Machine learning:</strong> PyTorch, Ray, scikit-learn,
+TensorBoard, MLflow</li>
+<li><strong>Infrastructure:</strong> Kubernetes, Kueue, Docker,
+Terraform, AWS, Google Cloud (GKE, Cloud SQL, BigQuery, GCS,
+Dataflow)</li>
+<li><strong>Backend and developer tooling:</strong> PostgreSQL, MySQL,
+Flask, Buildkite, CI/CD</li>
+</ul>
+</dd>
+<dt>Open source contributions</dt>
+<dd>
+<a href="https://github.com/python/cpython/commits?author=tdhopper"
+target="_blank">CPython</a> · <a
+href="https://datamicroscopes.github.io/"
+target="_blank">datamicroscopes</a> · <a
+href="https://github.com/pystorm/streamparse/commits?author=tdhopper"
+target="_blank">streamparse</a> · <a
+href="https://github.com/conda/conda/commits?author=tdhopper"
+target="_blank">conda</a> · <a
+href="https://github.com/ariddell/lda/commits?author=tdhopper"
+target="_blank">lda</a> · <a
+href="https://github.com/pandas-dev/pandas/commits?author=tdhopper"
+target="_blank">pandas</a>
+</dd>
+</dl>
+<h2 id="education">Education</h2>
+<dl>
+<dt>2010-2012</dt>
+<dd>
+<strong>Master of Operations Research</strong>; North Carolina State
+University, Raleigh, NC
+<em>Research: reinforcement learning for healthcare operations</em>
+</dd>
+<dt>2004-2008</dt>
+<dd>
+<strong>BS, Mathematics</strong>; Grove City College, Grove City, PA
+<em>Summa Cum Laude; minors in Applied Physics and Computer Science</em>
+</dd>
+</dl>
+<h2 id="personal-projects">Personal Projects</h2>
+<ul>
+<li><a href="https://pydevtools.com" target="_blank">pydevtools.com</a>:
+Python Developer Tooling Handbook</li>
+<li><a href="https://pythonplot.com" target="_blank">pythonplot.com</a>:
+A Rosetta Stone of Python plotting libraries for exploratory data
+analysis</li>
+</ul>
+<hr />
+<blockquote>
+<p><a href="https://tdhopper.com" target="_blank">tdhopper.com</a> • <a
+href="mailto:resume@tdhopper.com" class="email">resume@tdhopper.com</a>
+• (919) 473-3145<br />
+Indianapolis area, IN, USA</p>
+</blockquote>
+</body>
+</html>
