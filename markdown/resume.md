@@ -12,14 +12,14 @@ Experience
 
 #### [Spotify](https://www.spotify.com)<br>Machine Learning Infrastructure Engineer, *October 2024 – present*
 
-Build training and evaluation infrastructure for Spotify’s Artist-First AI Music Lab.
+Training and evaluation infrastructure for Spotify's Artist-First AI Music Lab.
 
-* Designed and launched a self-service platform for evaluating generated audio, combining automated metrics, listening tests, and model comparisons
-* Built pipelines for collecting human preference data and analyzing model comparisons; improved the reliability of the underlying statistical methods
-* Architected distributed PyTorch training job submission and queueing on Kubernetes (Kueue, Ray), unifying packaging, retry handling, and multi-cluster GPU scheduling
-* Built and maintained tooling for experiment tracking, GPU utilization, and troubleshooting long-running jobs
-* Standardized Python tooling and AI-assisted development practices across three repositories, including shared coding guidance, documentation, and automated review
-* Led the company-wide Python Guild and helped onboard and assess research engineers
+* Designed and launched a self-service web platform and CLI for evaluating generated audio, combining automated quality metrics, human listening tests, and model comparisons
+* Built pipelines to collect human preference data for model training and automate statistical analysis of listening tests
+* Architected distributed PyTorch training job submission and queueing on Kubernetes (Kueue, Ray)
+* Expanded experiment tracking and GPU observability with historical GPU-hours reporting and interactive Slack controls for long-running jobs
+* Standardized Python tooling and AI-assisted development across research repositories, including agent-friendly CLIs and automated code review
+* Facilitated the company-wide Python Guild and helped onboard research engineers
 
 #### [Varo Bank](https://www.varomoney.com/)<br>Sr. Staff Software Engineer, Machine Learning, *March 2024 – October 2024*<br>Staff Software Engineer, Machine Learning, *December 2021 – March 2024*
 
@@ -57,7 +57,7 @@ Build training and evaluation infrastructure for Spotify’s Artist-First AI Mus
 * Developed Python algorithms for real-time aggregation of large-scale time-series data on AWS
 * Contributed to [streamparse](https://github.com/pystorm/streamparse), an open-source library for real-time stream processing in Python
 
-#### [RTI International](http://www.rti.org/)<br>Data Scientist, *October 2012 – January 2014*
+#### [RTI International](https://www.rti.org/)<br>Data Scientist, *October 2012 – January 2014*
 
 * Provided analytics and computational support for research in public health, environmental modeling, and text mining
 
@@ -68,7 +68,7 @@ Technical Tools
 :   * **Languages:** Python, SQL; experience with C++, Go, R, and JavaScript
     * **Machine learning:** PyTorch, Ray, scikit-learn, TensorBoard, MLflow
     * **Infrastructure:** Kubernetes, Kueue, Docker, Terraform, AWS, Google Cloud (GKE, Cloud SQL, BigQuery, GCS, Dataflow)
-    * **Backend and developer tooling:** PostgreSQL, MySQL, Flask, Buildkite, CI/CD
+    * **Backend and developer tooling:** PostgreSQL, MySQL, Flask, CI/CD (Buildkite)
 
 Open source contributions
 :   [CPython](https://github.com/python/cpython/commits?author=tdhopper) · [datamicroscopes](https://datamicroscopes.github.io/) · [streamparse](https://github.com/pystorm/streamparse/commits?author=tdhopper) · [conda](https://github.com/conda/conda/commits?author=tdhopper) · [lda](https://github.com/ariddell/lda/commits?author=tdhopper) · [pandas](https://github.com/pandas-dev/pandas/commits?author=tdhopper)
@@ -76,12 +76,12 @@ Open source contributions
 Education
 ---------
 
-2010-2012
+2010–2012
 :   **Master of Operations Research**; North Carolina State University, Raleigh, NC
 
     *Research: reinforcement learning for healthcare operations*
 
-2004-2008
+2004–2008
 :   **BS, Mathematics**; Grove City College, Grove City, PA
 
     *Summa Cum Laude; minors in Applied Physics and Computer Science*
